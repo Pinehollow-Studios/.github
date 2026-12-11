@@ -18,6 +18,6 @@ tell you when it is fixed. We do not run a bounty programme.
 
 ## Scope
 
-The current TestFlight build of the app, the `main` branch of each repository,
-and the live sites. Each repository may carry its own `SECURITY.md` with more
+The current App Store version of the app and its TestFlight builds, the
+default branch of each repository, and the live sites. Each repository may carry its own `SECURITY.md` with more
 detail about its security model; this file is the org-wide default.
